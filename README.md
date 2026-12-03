@@ -7,7 +7,7 @@ MATLAB and Python scripts for
 > Submitted to Journal of Geophysical Research: Solid Earth.
 
 The focal mechanism catalogue (1-D and 3-D solutions, P-wave polarities, S/P amplitude ratios) and the stress
-inversion inputs and outputs are archived on Zenodo: **[DOI to be added]**.
+inversion inputs and outputs are archived on Zenodo: https://doi.org/10.5281/zenodo.24800536.
 
 ## Contents
 
