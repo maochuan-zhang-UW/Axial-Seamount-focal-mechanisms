@@ -1,0 +1,9 @@
+# data and outputs are never committed
+data/*
+!data/README.md
+*.mat
+*.png
+*.pdf
+*.asv
+.DS_Store
+__pycache__/

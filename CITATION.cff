@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the dataset."
+title: "Code for: Caldera Dynamics at Axial Seamount Revealed by Automated Composite Focal Mechanism Solutions"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Maochuan
+    affiliation: "School of Oceanography, University of Washington"
+  - family-names: Wilcock
+    given-names: William S. D.
+  - family-names: Waldhauser
+    given-names: Felix
+  - family-names: Wang
+    given-names: Kaiwen
+  - family-names: Schaff
+    given-names: David P.
+  - family-names: Tolstoy
+    given-names: Maya
+  - family-names: Tan
+    given-names: Yen Joe
+license: MIT
